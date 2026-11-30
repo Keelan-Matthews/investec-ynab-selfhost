@@ -1,0 +1,29 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.secrets.json
+
+# Raw n8n exports and execution payloads can contain credentials, bank data,
+# account numbers, transaction descriptions, and personal information.
+private/
+inputs/
+executions/
+
+# Generated audit output
+audit-output/
+
+# Local tooling noise
+.DS_Store
+__pycache__/
+*.pyc
+
+# Build and deployment artefacts
+node_modules/
+dist/
+coverage/
+cdk.out/
+.next/
+.vinext/
+.wrangler/
+next-env.d.ts

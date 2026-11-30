@@ -1,0 +1,41 @@
+{
+  "tenantId": "personal",
+  "planId": "YOUR_YNAB_PLAN_ID",
+  "mode": "paused",
+  "deploymentEpoch": "initial",
+  "pendingPolicy": "enabled_for_proven_classes",
+  "transferEnabled": false,
+  "transferRoutes": [],
+  "externalTransferRoutes": [],
+  "aiSuggestions": {
+    "enabled": false,
+    "model": "gpt-4o-mini-2024-07-18",
+    "webSearchModel": "gpt-5.6-luna",
+    "webSearchEnabled": false,
+    "webSearchContext": "low",
+    "maxSuggestionsPerRun": 3,
+    "maxMonthlyUsd": 1,
+    "maxInputTokens": 800,
+    "maxOutputTokens": 100
+  },
+  "maxMutationsPerRun": 20,
+  "maxTransactionMilliunits": "100000000",
+  "overlapDays": 14,
+  "sourceTimezone": "Africa/Johannesburg",
+  "weeklyReconciliation": {
+    "enabled": false,
+    "weekday": 7,
+    "localHour": 20
+  },
+  "liveBaselineComplete": false,
+  "accountMappings": [
+    {
+      "investecAccountId": "INVESTEC_ACCOUNT_ID",
+      "ynabAccountId": "YNAB_ACCOUNT_ID",
+      "currency": "ZAR",
+      "enabled": false,
+      "onBudget": true,
+      "accountType": "savings"
+    }
+  ]
+}
